@@ -61,7 +61,7 @@ public class AppUserController {
         return appUserService.getAllUsers();
     }
 
-    @GetMapping("/admin/role/users")
+    @GetMapping("/admin/role/users ")
     public List<AdminResponseDto> getAllUsersByRole() {
         return appUserService.getAllUsersByRole();
     }
